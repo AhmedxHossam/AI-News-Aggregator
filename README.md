@@ -1,4 +1,27 @@
-# AI News Aggregator (AI Compass) — Setup & Operations Guide
+# AI News Aggregator (AI Compass)
+
+A team-built AI news platform that collects content from multiple sources, enriches and ranks it, generates personalized digests, and provides a retrieval-based research assistant.
+
+**Stack:** Python · Django · Next.js · PostgreSQL / pgvector · Celery · Redis
+
+[Project website](https://ai-compass-sandy.vercel.app) · [Original team repository](https://github.com/M0hamed-Eid/ai-news-aggregator) · [My contribution commit](https://github.com/AhmedxHossam/ai-news-aggregator/commit/507a0b3148cb687dd74b58e3d1ffd00233e6ef94)
+
+## Team project & my contribution
+
+This is Ahmed Hossam's portfolio fork of a project developed collaboratively with the team. It preserves the original repository's authorship and commit history.
+
+My recorded contribution in [`507a0b3`](https://github.com/AhmedxHossam/ai-news-aggregator/commit/507a0b3148cb687dd74b58e3d1ffd00233e6ef94) covers:
+
+- Refactoring pipeline phases and improving execution logging.
+- Updating curator, digest, and email agent workflows.
+- Adding digest orchestration and improving Gmail SMTP delivery and error handling.
+- Extending user-profile configuration for expertise, preferences, and personalized email delivery.
+
+These points describe the changes recorded in that commit. The setup guide below documents the wider team application.
+
+---
+
+## Setup & Operations Guide
 
 Complete guide to spinning up the database, running the pipeline, serving the
 web app and the frontend, and verifying everything works end to end.
